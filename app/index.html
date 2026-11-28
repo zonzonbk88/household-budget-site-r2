@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hearth Ledger — the Rivera household budget</title>
+<meta name="description" content="Hearth Ledger keeps one household's money in one calm place: what came in, what went out, what is left, and what it is all for.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="top-inner">
+    <div class="brand">
+      <span class="flame" aria-hidden="true">⌂</span>
+      <div>
+        <h1>Hearth Ledger</h1>
+        <p id="household-line">The Rivera Household · Sofia, Daniel, Mia &amp; Noah</p>
+      </div>
+    </div>
+    <div class="month-switch" aria-label="Month">
+      <button id="prev-month" type="button" aria-label="Previous month">‹</button>
+      <strong id="month-label">November 2026</strong>
+      <button id="next-month" type="button" aria-label="Next month">›</button>
+    </div>
+  </div>
+  <nav class="tabs" aria-label="Sections">
+    <a href="#/" data-route="" class="active">Overview</a>
+    <a href="#/spending" data-route="spending">Spending</a>
+    <a href="#/planner" data-route="planner">Planner</a>
+    <a href="#/goals" data-route="goals">Goals &amp; bills</a>
+  </nav>
+</header>
+
+<main id="view" aria-live="polite"></main>
+
+<footer class="page">
+  <span>Hearth Ledger · demo data for the Rivera household, November 2026. Everything you change is saved in this browser only.</span>
+  <span><button class="btn-ghost btn-small" id="export-csv" type="button">Download CSV</button>
+  <button class="btn-ghost btn-small" id="reset-data" type="button">Reset demo data</button></span>
+</footer>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
